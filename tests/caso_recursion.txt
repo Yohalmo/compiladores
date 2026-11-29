@@ -1,0 +1,13 @@
+// Recursión y ciclos: cálculo de factorial
+int factorial(int n) {
+    if (n <= 1) return 1;
+    return n * factorial(n - 1);
+}
+
+void main() {
+    int i = 1;
+    while (i <= 5) {
+        imprimir("Factorial de", i, "=", factorial(i));
+        i = i + 1;
+    }
+}
