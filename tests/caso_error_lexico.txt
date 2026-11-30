@@ -1,0 +1,5 @@
+void main() {
+    int precio@ = 10;
+    int total# = 20;
+    imprimir("Texto sin cerrar);
+}

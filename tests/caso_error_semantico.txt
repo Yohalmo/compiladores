@@ -1,0 +1,11 @@
+int sumar(int a, int b) {
+    int res = a + b;
+}
+
+void main() {
+    int x = 10;
+    float x = 5.5;
+    int mal = 3.14;
+    no_existe = 20;
+    int r = sumar(10);
+}
